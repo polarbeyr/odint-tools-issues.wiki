@@ -34,9 +34,9 @@ You can also specify more than one target location: ```!conv TIME at LOCATION to
 
 ## Examples
 ```!conv 15 at Marseille to Helsinki``` converts 15:00 in Marseille time to Helsinki time  
-```!time 16,1am at Moscow to London``` converts 1:00 (or 1 AM) on the 16th day-of-month in Moscow time to London time  
-```!time 11:03 in CET to PST``` converts 11:03 in Central European time to Pacific Standard Time  
-```!time 23/02,21:00 in Reykjavík(IS) to Los Angeles, New York City, Moscow, JP``` converts 21:00 on the February 23 in Reyjavík time to Los Angeles, New York City, Moscow and Tokyo time  
+```!conv 1am at Moscow to London``` converts 1:00 (or 1 AM)in Moscow time to London time  
+```!conv 11:03 in CET to PST``` converts 11:03 in Central European time to Pacific Standard Time  
+```!conv 21:00 in Reykjavík to Los Angeles, New York City, Moscow, JP``` converts 21:00 in Reyjavík time to Los Angeles, New York City, Moscow and Tokyo time  
 
 ## sun
 ```!sun``` displays some info about the sun in some city, like sunset or sunrise for that day.  
